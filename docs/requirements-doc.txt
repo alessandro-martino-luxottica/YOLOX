@@ -4,5 +4,5 @@ sphinx==3.2.0
 recommonmark==0.6.0
 sphinx_rtd_theme
 omegaconf>=2.1.0.dev24
-hydra-core>=1.1.0.dev5
+hydra-core>=1.4.0.dev1
 sphinx-markdown-tables==0.0.15
